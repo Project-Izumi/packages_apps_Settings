@@ -170,8 +170,8 @@
     <string name="face_redo_warning_msg">Mevcut yüz taramasını kaldırıp yeni bir tane oluşturmak istediğinizden emin misiniz?</string>
 
     <!-- Settings version info -->
-    <string name="kasumi_version">Kasumi sürümü</string>
-    <string name="kasumi_maintainer">Maskeli kahraman!</string>
+    <string name="kasumi_version">Izumi sürümü</string>
+    <string name="kasumi_maintainer">Project Izumi</string>
     <string name="kasumi_maintainer_title">Cihaz geliştiricisi</string>
 
     <!-- Notification guts kill app button -->
@@ -263,8 +263,8 @@
     <string name="ticker_tick_duration_title">Şerit süresi</string>
     
     <!-- Labs -->
-    <string name="kasumi_labs">Kasumi\'nin Dolabı</string>
-    <string name="kasumi_labs_desc">Kasumi\'yi istediğiniz gibi giydirin~!</string>
+    <string name="kasumi_labs">Izumi özelleştirme</string>
+    <string name="kasumi_labs_desc">Renkler, durum çubuğu ve bildirim paneli</string>
     <string name="kasumi_nshade_category_title">Bildirim paneli</string>
     <string name="kasumi_statusbar_category_title">Durum çubuğu</string>
 

@@ -4,14 +4,14 @@
 
     <!-- About ROM Dashboard -->
     <string name="kasumi_rom_name">ROM Name</string>
-    <string name="kasumi_rom_name_summary">Project Kasumi</string>
+    <string name="kasumi_rom_name_summary">Project Izumi</string>
     <string name="kasumi_rom_version">ROM Version</string>
-    <string name="kasumi_rom_version_summary">1.4</string>
+    <string name="kasumi_rom_version_summary">0.1</string>
     <string name="kasumi_codename">Codename</string>
-    <string name="kasumi_codename_summary">PoPiPa</string>
-    <string name="kasumi_founder">ROM Founder</string>
-    <string name="kasumi_founder_summary">"Yuki (@AITEx64)"</string>
-    <string name="kasumi_tg_chat">Discord</string>
-    <string name="kasumi_tg_chat_summary">FRYUFtWDc6</string>
+    <string name="kasumi_codename_summary">Konata</string>
+    <string name="kasumi_founder">Based on</string>
+    <string name="kasumi_founder_summary">Project Kasumi · Project Materium · LineageOS · AOSP</string>
+    <string name="kasumi_tg_chat">Source code</string>
+    <string name="kasumi_tg_chat_summary">github.com/Project-Izumi</string>
 
 </resources>
